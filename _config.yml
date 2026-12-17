@@ -12,11 +12,13 @@ social:
   facebook: https://www.facebook.com/1490307907505947
   youtube: https://www.youtube.com/channel/UCTd2bS4zqhhCRZR7Od9UyMA
   github: https://github.com/shipwithai-studio
+  x: https://x.com/ShipWithAIHQ
   # Used by jekyll-seo-tag to tell search engines these profiles belong to the site.
   name: Ship With AI
   links:
     - https://www.instagram.com/shipwithai.studio/
     - https://www.youtube.com/channel/UCTd2bS4zqhhCRZR7Od9UyMA
     - https://www.facebook.com/1490307907505947
+    - https://x.com/ShipWithAIHQ
     - https://github.com/shipwithai-studio
 exclude: [README.md]

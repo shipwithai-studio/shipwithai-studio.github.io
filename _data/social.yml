@@ -15,8 +15,8 @@
   handle: Ship With AI
   url: https://www.facebook.com/1490307907505947
   blurb: Reels and updates on our Facebook Page.
-# - name: X
-#   icon: x
-#   handle: "@yourhandle"
-#   url: https://x.com/yourhandle
-#   blurb: Quick takes and links to new lessons.
+- name: X
+  icon: x
+  handle: "@ShipWithAIHQ"
+  url: https://x.com/ShipWithAIHQ
+  blurb: Quick AI tips and every new lesson.
