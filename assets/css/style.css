@@ -31,3 +31,7 @@ h1,h2,h3{color:var(--ink);line-height:1.2}h2{margin-top:56px}
 .reel-link{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:inline-block}
 .foot{border-top:1px solid #1E293B;max-width:960px;margin:0 auto;padding:24px 20px 40px;color:var(--muted);font-size:14px}
 .foot .links a{margin-right:18px}
+
+svg.yt{width:22px;height:16px;vertical-align:-3px}
+.btn.yt{background:#fff;color:#0F172A}
+.ytline{color:#CBD5E1}

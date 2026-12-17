@@ -21,12 +21,12 @@
     <div class="links">
       <a href="{{ site.social.instagram }}">Instagram</a>
       <a href="{{ site.social.facebook }}">Facebook</a>
-      {% if site.social.youtube != "" %}<a href="{{ site.social.youtube }}">YouTube</a>{% endif %}
       <a href="{{ site.social.github }}">GitHub</a>
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
       <a href="{{ '/privacy.html' | relative_url }}">Privacy</a>
       <a href="{{ '/terms.html' | relative_url }}">Terms</a>
     </div>
+    <p class="ytline"><a href="{{ site.social.youtube }}"><svg class="yt" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg> YouTube</a> · Our publishing tool uses YouTube API Services · <a href="{{ '/privacy.html' | relative_url }}">Privacy policy</a> · <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
     <p>© {{ 'now' | date: '%Y' }} Ship With AI. Voiceovers in our videos are AI-generated.</p>
   </footer>
 </body>
