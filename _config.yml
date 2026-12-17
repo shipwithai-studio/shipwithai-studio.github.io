@@ -1,0 +1,15 @@
+title: Ship With AI
+description: Learn to build with AI in 60 seconds. Short animated lessons, blog posts and open-source projects on GitHub Copilot, Claude, AI agents and AI security.
+url: https://shipwithai-studio.github.io
+baseurl: ""
+author: Ship With AI
+permalink: /blog/:year/:month/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+social:
+  instagram: https://www.instagram.com/shipwithai.studio/
+  facebook: https://www.facebook.com/1490307907505947
+  youtube: ""
+  github: https://github.com/shipwithai-studio
+exclude: [README.md]

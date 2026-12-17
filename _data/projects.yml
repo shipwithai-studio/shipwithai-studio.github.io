@@ -1,0 +1,6 @@
+# One entry per project. Shown on the home page (first 3) and on /projects/.
+# - name: Project name
+#   description: One line on what it does.
+#   url: https://github.com/shipwithai-studio/<repo>
+#   tags: [Claude, Automation]
+[]

@@ -1,0 +1,11 @@
+---
+layout: default
+title: Blog
+---
+<h1>Blog</h1>
+<p class="lead">The longer version of each reel: the why, the how, and the code.</p>
+<ul class="post-list">
+{% for post in site.posts %}
+  <li><span class="kicker">{{ post.date | date: '%b %-d, %Y' }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+{% endfor %}
+</ul>
