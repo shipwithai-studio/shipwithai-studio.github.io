@@ -4,7 +4,19 @@ layout: default
 <article class="post">
   <p class="kicker">{{ page.date | date: '%B %-d, %Y' }}{% if page.tags %} · {{ page.tags | join: ' · ' }}{% endif %}</p>
   <h1>{{ page.title }}</h1>
-  {% if page.reel %}<p class="reel-link">🎬 <a href="{{ page.reel }}">Watch the 60-second reel</a></p>{% endif %}
+  {%- assign r = site.data.reels | where: "slug", page.reel_slug | first -%}
+  {% if r %}
+  {%- assign yt = r.youtube | split: "/" | last -%}
+  <div class="reel-embed">
+    {% if r.youtube %}<iframe src="https://www.youtube-nocookie.com/embed/{{ yt }}" title="{{ r.title | escape }}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>{% endif %}
+    <p class="reel-links">🎬 Watch the 60-second reel:
+      {% if r.instagram %}<a href="{{ r.instagram }}">Instagram</a>{% endif %}
+      {% if r.youtube %}<a href="{{ r.youtube }}">YouTube</a>{% endif %}
+      {% if r.facebook %}<a href="{{ r.facebook }}">Facebook</a>{% endif %}
+      {% if r.x %}<a href="{{ r.x }}">X</a>{% endif %}
+    </p>
+  </div>
+  {% elsif page.reel %}<p class="reel-link">🎬 <a href="{{ page.reel }}">Watch the 60-second reel</a></p>{% endif %}
   <div class="body">{{ content }}</div>
   <p class="back"><a href="{{ '/blog/' | relative_url }}">← All posts</a></p>
 </article>

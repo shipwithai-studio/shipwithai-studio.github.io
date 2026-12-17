@@ -43,3 +43,4 @@ svg.yt{width:22px;height:16px;vertical-align:-3px}
 .reel-body{display:flex;flex-direction:column;gap:6px;padding:14px 16px 16px;color:#CBD5E1}.reel-body strong{color:var(--ink);font-size:17px;line-height:1.3}
 .reel-links{display:flex;align-items:center;gap:12px;margin-top:6px;flex-wrap:wrap}.reel-links .read{margin-left:auto;font-weight:600;font-size:14px}
 @media(min-width:700px){.reel-cover img{aspect-ratio:4/5}}
+.reel-embed{margin:18px 0 8px}.reel-embed iframe{display:block;width:min(100%,315px);aspect-ratio:9/16;border:0;border-radius:14px;background:#000}
