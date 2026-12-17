@@ -3,6 +3,7 @@ layout: post
 title: "Your AI forgets everything you tell it. Here's the 2-minute fix"
 tags: [Copilot, Claude, Prompting]
 reel: https://www.instagram.com/reel/Dg-RH_XhTqc/
+reel_slug: copilot-projects-vs-chat
 ---
 Plain chat starts from zero every time. So you copy, paste, explain your stack and repeat yourself, every single conversation.
 

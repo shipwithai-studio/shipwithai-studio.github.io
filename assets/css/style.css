@@ -37,3 +37,9 @@ svg.yt{width:22px;height:16px;vertical-align:-3px}
 .ytline{color:#CBD5E1}
 .si{width:26px;height:26px;flex:none}.si-row{display:flex;align-items:center;gap:10px}
 .cards.social{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.reel{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.reel-cover img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.reel-body{display:flex;flex-direction:column;gap:6px;padding:14px 16px 16px;color:#CBD5E1}.reel-body strong{color:var(--ink);font-size:17px;line-height:1.3}
+.reel-links{display:flex;align-items:center;gap:12px;margin-top:6px;flex-wrap:wrap}.reel-links .read{margin-left:auto;font-weight:600;font-size:14px}
+@media(min-width:700px){.reel-cover img{aspect-ratio:4/5}}

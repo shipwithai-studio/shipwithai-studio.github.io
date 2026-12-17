@@ -1,0 +1,44 @@
+# Every published reel, newest first. reel-studio's "Publish reel" workflow adds an entry here
+# automatically (and drops the cover into assets/reels/<slug>.jpg). Leave a link empty if the
+# reel isn't on that platform. A blog post shows up on the reel's card when its front matter
+# has `reel_slug: <slug>`.
+- slug: lock-your-accounts
+  title: "AI cyberattack in 60 days? Lock your accounts tonight"
+  date: 2026-12-16
+  blurb: "Four locks for your bank, email and investment accounts, from passwords to passkeys."
+  instagram: https://www.instagram.com/reel/DhBxqwzx5OQ/
+  youtube: https://youtube.com/shorts/GuHTWvOTN2I
+  facebook: https://www.facebook.com/reel/1196276779470379/
+  x:
+- slug: forward-deployed-engineer
+  title: "AI's hottest job right now: forward deployed engineer"
+  date: 2026-12-15
+  blurb: "One customer, many problems, built on their real systems. And it pays about $40K more."
+  instagram: https://www.instagram.com/reel/Dg_D7YQs0Yv/
+  youtube: https://youtube.com/shorts/LDwa4NRPK6I
+  facebook: https://www.facebook.com/reel/1470257728606400/
+  x:
+- slug: skillspector
+  title: "1 in 4 AI agent skills has a security hole"
+  date: 2026-12-15
+  blurb: "Skills run with your access. Scan them with SkillSpector before you install."
+  instagram: https://www.instagram.com/reel/Dg-Viv9hsuM/
+  youtube: https://youtube.com/shorts/t0lKC6OE_k4
+  facebook: https://www.facebook.com/reel/1711820507234012/
+  x:
+- slug: rsa-ecc-quantum
+  title: "Hackers are stealing your data now, to read it later"
+  date: 2026-12-15
+  blurb: "Quantum computers will break RSA and elliptic curves. What to do about it this year."
+  instagram: https://www.instagram.com/reel/Dg-TNBeAigY/
+  youtube: https://youtube.com/shorts/Bbhbp4L6jIM
+  facebook: https://www.facebook.com/reel/3320075574853855/
+  x:
+- slug: copilot-projects-vs-chat
+  title: "Your AI forgets everything you tell it"
+  date: 2026-12-15
+  blurb: "The two-minute fix: a project in GitHub Copilot or Claude, so every prompt starts with your context."
+  instagram: https://www.instagram.com/reel/Dg-RH_XhTqc/
+  youtube: https://youtube.com/shorts/dD1hApTWnsc
+  facebook: https://www.facebook.com/reel/1139261382073969/
+  x:

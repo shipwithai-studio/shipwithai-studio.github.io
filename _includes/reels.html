@@ -1,0 +1,21 @@
+{%- assign items = site.data.reels -%}
+<div class="reels">
+{% for r in items limit: include.limit %}
+  {%- assign post = site.posts | where: "reel_slug", r.slug | first -%}
+  <article class="reel">
+    <a class="reel-cover" href="{{ r.instagram | default: r.youtube }}"><img src="{{ '/assets/reels/' | append: r.slug | append: '.jpg' | relative_url }}" alt="{{ r.title | escape }}" loading="lazy" width="540" height="960"></a>
+    <div class="reel-body">
+      <span class="kicker">{{ r.date | date: '%b %-d, %Y' }}</span>
+      <strong>{{ r.title }}</strong>
+      <span class="muted">{{ r.blurb }}</span>
+      <span class="reel-links">
+        {%- if r.instagram %}<a href="{{ r.instagram }}" title="Watch on Instagram">{% include social-icon.html icon='instagram' %}</a>{% endif -%}
+        {%- if r.youtube %}<a href="{{ r.youtube }}" title="Watch on YouTube">{% include social-icon.html icon='youtube' %}</a>{% endif -%}
+        {%- if r.facebook %}<a href="{{ r.facebook }}" title="Watch on Facebook">{% include social-icon.html icon='facebook' %}</a>{% endif -%}
+        {%- if r.x %}<a href="{{ r.x }}" title="See it on X">{% include social-icon.html icon='x' %}</a>{% endif -%}
+        {%- if post %}<a class="read" href="{{ post.url | relative_url }}">Read the post →</a>{% endif -%}
+      </span>
+    </div>
+  </article>
+{% endfor %}
+</div>
