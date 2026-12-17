@@ -1,0 +1,22 @@
+# Where to follow Ship With AI. Shown on the home page ("Follow along") and in the footer.
+# To add a network, add an entry; `icon` must match a case in _includes/social-icon.html.
+- name: Instagram
+  icon: instagram
+  handle: "@shipwithai.studio"
+  url: https://www.instagram.com/shipwithai.studio/
+  blurb: 60-second animated reels, new ones every week.
+- name: YouTube
+  icon: youtube
+  handle: Ship With AI
+  url: https://www.youtube.com/channel/UCTd2bS4zqhhCRZR7Od9UyMA
+  blurb: Every lesson as a YouTube Short.
+- name: Facebook
+  icon: facebook
+  handle: Ship With AI
+  url: https://www.facebook.com/1490307907505947
+  blurb: Reels and updates on our Facebook Page.
+# - name: X
+#   icon: x
+#   handle: "@yourhandle"
+#   url: https://x.com/yourhandle
+#   blurb: Quick takes and links to new lessons.

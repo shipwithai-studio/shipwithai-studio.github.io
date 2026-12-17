@@ -35,3 +35,4 @@ h1,h2,h3{color:var(--ink);line-height:1.2}h2{margin-top:56px}
 svg.yt{width:22px;height:16px;vertical-align:-3px}
 .btn.yt{background:#fff;color:#0F172A}
 .ytline{color:#CBD5E1}
+.si{width:26px;height:26px;flex:none}.si-row{display:flex;align-items:center;gap:10px}

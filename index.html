@@ -6,7 +6,21 @@ title: Learn to build with AI in 60 seconds
   <p class="prompt-line">$ ship --with ai <span class="cur"></span></p>
   <h1>Learn to build with AI<br><span>in 60 seconds.</span></h1>
   <p class="lead">Short, animated lessons, hands-on blog posts and open-source projects on GitHub Copilot, Claude, AI agents and AI security. No hype, just what works.</p>
-  <p class="cta"><a class="btn" href="{{ site.social.instagram }}">Watch the reels</a> <a class="btn yt" href="{{ site.social.youtube }}"><svg class="yt" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg> YouTube Shorts</a> <a class="btn ghost" href="{{ '/blog/' | relative_url }}">Read the blog</a></p>
+  <p class="cta"><a class="btn" href="{{ site.social.instagram }}">Watch the reels</a> <a class="btn yt" href="{{ site.social.youtube }}"><svg class="yt" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg> YouTube Shorts</a> <a class="btn ghost" href="{{ '/blog/' | relative_url }}">Read the blog</a> <a class="btn ghost" href="#follow">Follow</a></p>
+</section>
+
+<section id="follow">
+  <h2>Follow along</h2>
+  <p class="muted">A new 60-second lesson every week. Pick your favourite app.</p>
+  <div class="cards social">
+  {% for s in site.data.social %}
+    <a class="card" href="{{ s.url }}" rel="noopener">
+      <span class="si-row">{% include social-icon.html icon=s.icon %}<strong>{{ s.name }}</strong></span>
+      <span class="kicker">{{ s.handle }}</span>
+      <span>{{ s.blurb }}</span>
+    </a>
+  {% endfor %}
+  </div>
 </section>
 
 <section>

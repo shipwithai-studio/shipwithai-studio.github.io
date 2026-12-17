@@ -19,9 +19,8 @@
   <main class="wrap">{{ content }}</main>
   <footer class="foot">
     <div class="links">
-      <a href="{{ site.social.instagram }}">Instagram</a>
-      <a href="{{ site.social.facebook }}">Facebook</a>
-      <a href="{{ site.social.github }}">GitHub</a>
+      {% for s in site.data.social %}<a href="{{ s.url }}" rel="noopener">{{ s.name }}</a>
+      {% endfor %}<a href="{{ site.social.github }}">GitHub</a>
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
       <a href="{{ '/privacy.html' | relative_url }}">Privacy</a>
       <a href="{{ '/terms.html' | relative_url }}">Terms</a>
