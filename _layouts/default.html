@@ -32,5 +32,6 @@
     <p class="ytline"><a href="{{ site.social.youtube }}"><svg class="yt" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg> YouTube</a> · Our publishing tool uses YouTube API Services · <a href="{{ '/privacy.html' | relative_url }}">Privacy policy</a> · <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
     <p>© {{ 'now' | date: '%Y' }} Ship With AI. Voiceovers in our videos are AI-generated.</p>
   </footer>
+  {% if site.goatcounter and jekyll.environment == "production" %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{% endif %}
 </body>
 </html>

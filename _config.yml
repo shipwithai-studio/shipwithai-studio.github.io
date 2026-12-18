@@ -33,3 +33,6 @@ exclude: [README.md]
 defaults:
   - scope: { path: "" }
     values: { image: /assets/img/og-default.jpg }
+
+# Cookie-free page view counter (no personal data). Set to the GoatCounter site code to turn it on.
+goatcounter: ""
