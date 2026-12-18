@@ -3,7 +3,7 @@
 {% for r in items limit: include.limit %}
   {%- assign post = site.posts | where: "reel_slug", r.slug | first -%}
   <article class="reel">
-    <a class="reel-cover" href="{{ r.instagram | default: r.youtube }}"><img src="{{ '/assets/reels/' | append: r.slug | append: '.jpg' | relative_url }}" alt="{{ r.title | escape }}" loading="lazy" width="540" height="960"></a>
+    <a class="reel-cover" href="{{ r.instagram | default: r.youtube }}"><img src="{{ '/assets/reels/' | append: r.slug | append: '.jpg' | relative_url }}" alt="{{ r.title | escape }}" {% if forloop.index > 3 %}loading="lazy"{% else %}fetchpriority="{% if forloop.first %}high{% else %}auto{% endif %}"{% endif %} width="540" height="960"></a>
     <div class="reel-body">
       <span class="kicker">{{ r.date | date: '%b %-d, %Y' }}</span>
       <strong>{{ r.title }}</strong>
