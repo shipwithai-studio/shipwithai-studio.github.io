@@ -2,6 +2,14 @@
 # automatically (and drops the cover into assets/reels/<slug>.jpg). Leave a link empty if the
 # reel isn't on that platform. A blog post shows up on the reel's card when its front matter
 # has `reel_slug: <slug>`.
+- slug: ai-security-risk
+  title: "Human vs AI agent: is coding without AI a security risk?"
+  date: 2026-12-20
+  blurb: "Round 1, speed: attackers send AI agents that turn fresh patches into exploits with no human involved (Google, Nov 2026). On average, attacks now…"
+  instagram: https://www.instagram.com/reel/DhKmuAMhb88/
+  youtube: https://youtube.com/shorts/NvRoDGFtWE4
+  facebook: https://www.facebook.com/reel/1486423160291458/
+  x:
 - slug: ai-cyber-attacks
   title: "AI cyber attacks explained like a movie: banks, governments, and you"
   date: 2026-12-18
