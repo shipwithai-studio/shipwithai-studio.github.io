@@ -1,22 +1,30 @@
 ---
 layout: default
 ---
-<article class="post">
-  <p class="kicker">{{ page.date | date: '%B %-d, %Y' }}{% if page.tags %} · {{ page.tags | join: ' · ' }}{% endif %}</p>
-  <h1>{{ page.title }}</h1>
-  {%- assign r = site.data.reels | where: "slug", page.reel_slug | first -%}
+{%- assign r = site.data.reels | where: "slug", page.reel_slug | first -%}
+{%- assign words = content | strip_html | number_of_words -%}
+{%- assign minutes = words | divided_by: 220 | at_least: 1 -%}
+<article class="post{% if r %} has-reel{% endif %}">
+  <header class="post-head">
+    <p class="kicker"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time> · {{ minutes }} min read{% if page.tags %} · {{ page.tags | join: ' · ' }}{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+  </header>
   {% if r %}
   {%- assign yt = r.youtube | split: "/" | last -%}
-  <div class="reel-embed">
-    {% if r.youtube %}<iframe src="https://www.youtube-nocookie.com/embed/{{ yt }}" title="{{ r.title | escape }}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>{% endif %}
-    <p class="reel-links">🎬 Watch the 60-second reel:
-      {% if r.instagram %}<a href="{{ r.instagram }}">Instagram</a>{% endif %}
-      {% if r.youtube %}<a href="{{ r.youtube }}">YouTube</a>{% endif %}
-      {% if r.facebook %}<a href="{{ r.facebook }}">Facebook</a>{% endif %}
-      {% if r.x %}<a href="{{ r.x }}">X</a>{% endif %}
+  <aside class="reel-aside" aria-label="Watch the reel">
+    {% if r.youtube %}<div class="reel-embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ yt }}" title="{{ r.title | escape }}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>{% endif %}
+    <a class="reel-card" href="{{ r.youtube | default: r.instagram }}">
+      <img src="{{ '/assets/reels/' | append: r.slug | append: '.jpg' | relative_url }}" alt="" width="540" height="960" loading="lazy">
+      <span><strong>Watch the 60-second reel</strong><small>The short version of this post</small></span>
+    </a>
+    <p class="reel-links"><span>Also on</span>
+      {%- if r.instagram %}<a href="{{ r.instagram }}" title="Watch on Instagram">{% include social-icon.html icon='instagram' %}<span class="sr">Instagram</span></a>{% endif -%}
+      {%- if r.youtube %}<a href="{{ r.youtube }}" title="Watch on YouTube">{% include social-icon.html icon='youtube' %}<span class="sr">YouTube</span></a>{% endif -%}
+      {%- if r.facebook %}<a href="{{ r.facebook }}" title="Watch on Facebook">{% include social-icon.html icon='facebook' %}<span class="sr">Facebook</span></a>{% endif -%}
+      {%- if r.x %}<a href="{{ r.x }}" title="Watch on X">{% include social-icon.html icon='x' %}<span class="sr">X</span></a>{% endif -%}
     </p>
-  </div>
-  {% elsif page.reel %}<p class="reel-link">🎬 <a href="{{ page.reel }}">Watch the 60-second reel</a></p>{% endif %}
+  </aside>
+  {% elsif page.reel %}<p class="reel-link"><a href="{{ page.reel }}">Watch the 60-second reel</a></p>{% endif %}
   <div class="body">{{ content }}</div>
   <p class="back"><a href="{{ '/blog/' | relative_url }}">← All posts</a></p>
 </article>

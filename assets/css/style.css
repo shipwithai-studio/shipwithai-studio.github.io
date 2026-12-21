@@ -7,7 +7,7 @@ a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
 .top{max-width:960px;margin:0 auto;padding:22px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .brand{color:var(--ink);font-weight:800;font-size:20px}.brand b{color:var(--cyan)}
 .prompt{font-family:ui-monospace,Menlo,monospace;color:var(--cyan)}
-.top nav a{color:var(--muted);margin-left:20px;font-weight:600}.top nav a:hover{color:var(--ink)}
+.top nav{display:flex;gap:20px}.top nav a{color:var(--muted);font-weight:600}.top nav a:hover{color:var(--ink)}
 .wrap{max-width:960px;margin:0 auto;padding:10px 20px 60px}
 h1,h2,h3{color:var(--ink);line-height:1.2}h2{margin-top:56px}
 .hero{padding:56px 0 10px}
@@ -54,3 +54,31 @@ svg.yt{width:22px;height:16px;vertical-align:-3px}
 .post table{border-collapse:collapse;width:100%;font-size:15px}.post td,.post th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
 .post ol.refs li{margin:6px 0;font-size:15px}
 .footnotes{font-size:14px;color:var(--muted);border-top:1px solid #1E293B;margin-top:12px;padding-top:8px}.footnotes li{margin:6px 0;word-break:break-word}.post img{max-width:100%;height:auto;display:block;margin:22px 0;border-radius:16px}.post table{border-collapse:collapse;width:100%;font-size:15px;margin:16px 0;display:block;overflow-x:auto}.post th,.post td{border:1px solid #22304a;padding:8px 10px;text-align:left;vertical-align:top}.post th{background:#0B1220;color:var(--ink)}sup a.footnote{font-size:12px}
+
+/* Blog post polish (impeccable critique 2026-12-20): reading column, reel rail, wayfinding */
+::selection{background:#22D3EE55;color:var(--ink)}
+a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.post .body{max-width:68ch}
+.post h1{font-size:clamp(30px,4.6vw,44px);letter-spacing:-.02em;text-wrap:balance;margin:10px 0 18px}
+.post h2,.post h3{text-wrap:balance;scroll-margin-top:24px}.post h2{margin:56px 0 12px}
+.post sup{line-height:0}
+.post .body p{text-wrap:pretty}
+.post .stills{grid-template-columns:repeat(auto-fit,minmax(96px,1fr))}
+.reel-aside{margin:6px 0 30px}
+.reel-aside .reel-embed{display:none}
+.reel-card{display:flex;align-items:center;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;color:#CBD5E1}
+.reel-card:hover{border-color:var(--cyan);text-decoration:none}
+.reel-card img{width:64px;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:8px;margin:0;flex:none}
+.reel-card strong{display:block;color:var(--ink);font-size:16px}.reel-card small{color:var(--muted);font-size:14px}
+.reel-aside .reel-links{gap:10px;margin:10px 0 0;color:var(--muted);font-size:14px}
+.reel-aside .reel-links a{display:inline-flex}.reel-aside .si{width:24px;height:24px}
+@media(min-width:1000px){
+  .post.has-reel{max-width:none;display:grid;grid-template-columns:minmax(0,68ch) 250px;column-gap:56px;align-items:start}
+  .post.has-reel>*{grid-column:1}
+  .post.has-reel .reel-aside{grid-column:2;grid-row:1/span 3;position:sticky;top:24px;margin:24px 0 0}
+  .reel-aside .reel-embed{display:block;margin:0}
+  .reel-aside .reel-embed iframe{width:100%}
+  .reel-aside .reel-card{display:none}
+  .reel-aside .reel-links{justify-content:flex-start}
+}
