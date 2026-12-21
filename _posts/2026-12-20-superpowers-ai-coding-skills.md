@@ -1,18 +1,20 @@
 ---
 layout: post
 title: "Superpowers explained: the AI coding skills that make your agent plan, test and prove it"
-description: "Superpowers is a free skills library that makes coding agents brainstorm, plan, test first and prove their work. What each skill does, which projects it fits (a few weeks' build, not a multi-team roadmap), and its honest pros and cons, with sources."
+description: "Superpowers makes coding agents brainstorm, plan, test first and prove their work. A head-to-head test found the same score at 2.8x the cost on a small task. Here is what each skill does, which projects it fits, and its pros and cons, with sources."
 tags: [AI skills, Claude Code, AI agents]
 reel_slug: superpowers
 ---
-About 340,000 developers have starred one plugin on GitHub.[^stars] It's free, and the first thing it does is stop your AI from writing code.
+In December 2026, a developer gave the same small app to two AI coding agents. One had the Superpowers plugin installed. Both got a perfect score, and the Superpowers runs cost almost three times as much.[^herlein]
 
-That plugin is **Superpowers**, an open-source skills library for coding agents by Jesse Vincent and the team at Prime Radiant.[^repo] This is part 3 of our **AI skills** series. Part 1 covers Ponytail, part 2 covers Matt Pocock's skills, and part 4 covers AWS AI-DLC. Here we look at what Superpowers does, which projects it suits, the skills that matter most, and where it gets in the way.
+So when is Superpowers worth it? This post covers what it does, the skills that matter, which projects it suits, and that test in detail.
+
+**Superpowers** is a free, open-source skills library for coding agents by Jesse Vincent and the team at Prime Radiant, with about 340,000 GitHub stars.[^repo][^stars] This is part 3 of our **AI skills** series. Part 1 covers Ponytail, part 2 covers Matt Pocock's skills, and part 4 covers AWS AI-DLC. Here we look at what Superpowers does, which projects it suits, the skills that matter most, and where it gets in the way.
 
 <div class="stills">
-  <img src="/assets/blog/superpowers/hook.jpg" alt="Reel slide: 340K devs starred a plugin that stops AI coding. A caped AI agent." loading="lazy">
+  <img src="/assets/blog/superpowers/hook.jpg" alt="Reel slide: Same app. Same score. 2.8x the cost. A plain agent and a caped agent, both scoring 32 out of 32." loading="lazy">
   <img src="/assets/blog/superpowers/workflow.jpg" alt="Reel slide: Plan before code. Ask, plan, sub-agent per task, review then finish." loading="lazy">
-  <img src="/assets/blog/superpowers/fit.jpg" alt="Reel slide: Best fit. Weak fit versus sweet spot by size, team and scope." loading="lazy">
+  <img src="/assets/blog/superpowers/fit.jpg" alt="Reel slide: Best fit. Just build for small, clear tasks; use it for fuzzy or big work." loading="lazy">
 </div>
 
 ## The short answer
@@ -21,7 +23,8 @@ That plugin is **Superpowers**, an open-source skills library for coding agents 
 - **What changes:** your agent asks what you want, writes a plan, builds each task with a fresh sub-agent, tests first, gets reviewed, and only says "done" with proof.
 - **Best fit:** features that take **hours to days**, inside a build of **a few weeks**, for a solo developer or a small team. So the idea that it suits "about a one-month project" is **mostly true**.
 - **Weak fit:** one-line fixes (too much ceremony) and multi-month roadmaps across many teams (it has no layer for that, which is where AWS AI-DLC comes in).
-- **Main cost:** more tokens and more time per task, and it's opinionated. If your team doesn't write tests, it will fight you.
+- **Main cost:** more time and money per task. In one head-to-head test on a small, clear task it took about 2.1x the time and 2.8x the cost for the same score.[^herlein] It's also opinionated: if your team doesn't write tests, it will fight you.
+- **Rule of thumb:** fuzzy or bigger work? Let it plan. Clear spec, small task? Just build.
 
 ## What Superpowers actually is
 
@@ -61,7 +64,7 @@ Superpowers works **one feature at a time**. Each step is a skill that fires on 
 </svg>
 </div>
 
-1. **Brainstorming.** Before anything is built, the agent draws out what you want and why, then plays it back for you to correct. Small changes get a short design note. Projects get a design document.[^repo] Since v7.1, if the whole fix fits in one message, it can skip the document and just show you the edit.[^notes]
+1. **Brainstorming.** Before anything is built, the agent draws out what you want and why, then plays it back for you to correct. Small changes get a short design note. Projects get a design document.[^repo] Users complained that v7.0 asked too many obvious questions.[^issue2530] v7.1 (December 11, 2026) asks fewer, and if the whole fix fits in one message, it can skip the document and just show you the edit.[^notes]
 2. **Writing plans.** Once you approve the design, it breaks the work into bite-sized tasks, each with exact file paths and checks. The README says the plan should be clear enough for "an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing" to follow.[^repo]
 3. **Using git worktrees.** It creates an isolated workspace on a new branch and checks the tests pass before it starts.[^repo]
 4. **Subagent-driven development** (or **executing plans**). It either sends a fresh sub-agent to each task with a review after each one (most thorough), or works through the tasks in one session with one review at the end (cheapest). It's "not uncommon" for the agent to work on its own for a couple of hours without leaving the plan.[^repo]
@@ -131,23 +134,42 @@ It isn't limited to one month, though. A team can use Superpowers on every featu
 
 | Project | Superpowers? | Why |
 |---|---|---|
-| One-line fix, typo, config change | Skip it | The ceremony costs more than the fix. v7.1 shortens this path, but it's still a workflow built for features[^notes] |
+| One-line fix, or any small task with a clear spec | Skip it | The ceremony costs more than the fix. v7.1 shortens this path, but it's still a workflow built for features[^notes] |
 | Weekend prototype or exploring an idea | Usually skip | Building the wrong thing quickly is how you learn here[^botmonster] |
-| A feature or service built over days to a few weeks | **Yes, sweet spot** | Plan, tests and reviews pay off within the first hour[^botmonster] |
+| A fuzzy feature or a service built over days to a few weeks | **Yes, sweet spot** | Plan, tests and reviews pay off within the first hour[^botmonster] |
 | A codebase with no tests | Yes, but expect friction | Test-first is enforced, so the first weeks are slower |
 | Multi-month programme across several teams | Use it per feature, add a lifecycle on top | It has no shared roadmap, requirements or operations layer. Look at AI-DLC or Spec Kit[^aidlc][^nashtech] |
+
+## What a head-to-head test found
+
+Greg Herlein ran a small, careful experiment and published it on December 15, 2026.[^herlein] The task was a Go command-line tool that reads a PNG file and reports its structure as JSON, fully specified up front and scored by a hidden set of 32 acceptance tests. He ran Claude Code five times with Superpowers 7.0.2 installed and five times without, on two models, alternating the runs.
+
+| Claude Opus 5.5, median of 5 runs | Without Superpowers | With Superpowers |
+|---|---|---|
+| Score | 32/32 every run | 32/32 every run |
+| Time | 128 s | 267 s (2.1x) |
+| Turns | 9 | 34 |
+| Cost (Claude Code's estimate) | $0.54 | $1.49 (2.8x) |
+| Tests written | 26 | 33 |
+| Design and plan docs | 0 | 2 |
+
+Opus 4.8 showed the same pattern: the same perfect score, at about 1.6x the time and 2.6x the cost.[^herlein]
+
+Keep the scale in mind. It's one small task with a complete spec, five runs per arm, and nobody answering the brainstorming questions. Herlein says so himself, and notes he didn't test harder or vaguer tasks. He also found that with a plain prompt, the agent never used a Superpowers skill in five runs, so "installed" and "used" are different things.[^herlein] His own rule afterwards: "Clear spec, small task: just build." He kept brainstorming for vague or large tasks.
+
+That matches the fit table above. Superpowers pays for itself when the hard part is working out what to build and keeping a long run on track. When the spec is already clear and the task is small, it adds cost without improving the result.
 
 ## Pros and cons
 
 | Pros | Cons |
 |---|---|
-| Plans before code, so fewer wrong turns | **More tokens and time per task.** Design, plan and per-task reviews add up |
+| Plans before code, so fewer wrong turns | **More time and cost per task.** About 2.1x the time and 2.8x the cost on one small task, for the same score[^herlein] |
 | Real test-first development | **Overkill for small fixes** and throwaway scripts[^botmonster] |
 | Proof before "done" | **Very opinionated.** It fights teams that don't want tests or design docs[^botmonster] |
 | Can run unattended for hours on a good plan[^repo] | Mostly closed to outside skill contributions, since every change must work on every supported agent[^repo] |
 | Free, MIT, works across about fifteen agents[^repo] | An optional visual companion loads a logo that reports the version in use. Turn it off with `SUPERPOWERS_DISABLE_TELEMETRY`[^repo] |
 
-**About the token cost.** One user measured about 22,000 tokens of skills at start-up, about 11% of a 200K context window.[^issue190] The maintainer closed the report, saying he was "pretty confident that all skills are not being loaded at startup time" and that the context readout was misleading.[^issue190] Since then, v6.0 rewrote the per-task review and reported results "roughly twice as fast" on "almost 50% fewer tokens" in their own evals, measured against older Superpowers, not against a plain agent.[^notes] Our take: expect it to cost more than an agent with no workflow, and only use it where that extra care pays off.
+**About the token cost.** One user measured about 22,000 tokens of skills at start-up, about 11% of a 200K context window.[^issue190] The maintainer closed the report, saying he was "pretty confident that all skills are not being loaded at startup time" and that the context readout was misleading.[^issue190] Since then, v6.0 rewrote the per-task review and reported results "roughly twice as fast" on "almost 50% fewer tokens" in their own evals, measured against older Superpowers, not against a plain agent.[^notes] Our take: expect it to cost more than an agent with no workflow, as Herlein's test shows, and use it where that extra care pays off.
 
 ## How to start
 
@@ -173,10 +195,12 @@ A few tips from using it:
 - **Starter pack:** our [onboard your AI coding agent](/blog/2026/12/onboard-your-ai-coding-agent/) post (and reel) covers the everyday setup: Ponytail, Matt Pocock's skills, SkillSpector, a short rulebook, hooks and Projects.
 - **Write your own skills:** our free [ai-skills workspace](https://github.com/shipwithai-studio/ai-skills) has skill templates, patterns, a linter and a security scanner.
 
-**Plan first. Prove it's done.** If this helped, share it with a developer friend whose AI keeps saying "done" too early.
+**Plan when it's fuzzy. Just build when it's clear.** If this helped, share it with a developer friend whose AI keeps saying "done" too early.
 
 ## References
 
+[^herlein]: Greg Herlein, "Superpowers Coding Skills Considered Harmful?", Sea Change blog, December 15, 2026. <https://blog.herlein.com/post/superpowers-claude-code-ab-test/>
+[^issue2530]: GitHub issue #2530, "v7's brainstorm questions are rather annoying", obra/superpowers, October 2026. <https://github.com/obra/superpowers/issues/2530>
 [^stars]: Star History, "obra/superpowers" (340.7K stars, global rank #14), checked December 19, 2026. <https://www.star-history.com/obra/superpowers>
 [^repo]: Jesse Vincent and Prime Radiant, "obra/superpowers" README (How it works, Installation, The Basic Workflow, What's Inside, Philosophy, Contributing, Visual companion telemetry), GitHub, v7.1.0. <https://github.com/obra/superpowers>
 [^launch]: Jesse Vincent, "Superpowers: How I'm using coding agents in October 2025", blog.fsck.com, October 9, 2025. <https://blog.fsck.com/2025/10/09/superpowers/>
