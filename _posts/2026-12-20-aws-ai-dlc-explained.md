@@ -5,7 +5,7 @@ description: "AI-DLC is AWS's open-source AI-Driven Development Life Cycle: the 
 tags: [AI skills, AI coding, AWS]
 reel_slug: aws-ai-dlc
 ---
-One team finished 160 story points of work that had been estimated at about three months. They did it in a three-day workshop.[^prisma] The method they used is **AI-DLC**, the AI-Driven Development Life Cycle from AWS, and it's now open source and runs inside the AI coding tool you probably already use.[^repo]
+In an AWS-run workshop, one team finished 160 story points of work that had been estimated at about three months. It took them three days.[^prisma] The method they used is **AI-DLC**, the AI-Driven Development Life Cycle from AWS, and it's now open source and runs inside the AI coding tool you probably already use.[^repo]
 
 This is part 4 of 4 in our **AI skills** series. Ponytail, Matt Pocock's skills and Superpowers help one developer work better day to day or ship a project. AI-DLC is built for something bigger: getting a **whole team** through a **project that lasts months**. This post is the long version of our reel, with the source behind every number.
 
@@ -17,9 +17,9 @@ This is part 4 of 4 in our **AI skills** series. Ponytail, Matt Pocock's skills 
 
 ## The short answer
 
-**AI-DLC is a project method, not a prompt trick.** You don't ask the AI to write code. The AI writes a plan, asks your team the questions it needs answered, and waits for a person to approve each step before it builds anything.[^aws-blog]
+AI-DLC is a project method. You don't ask the AI to write code: the AI writes a plan, asks your team the questions it needs answered, and waits for a person to approve each step before it builds anything.[^aws-blog]
 
-**Is it only for big, multi-month projects? Mostly, yes.** The full lifecycle has 5 phases and 33 stages, 14 agents, an audit trail of 145 kinds of events, and an approval gate after each stage.[^repo] That ceremony pays off when many people, many modules and months of work have to stay in sync, or when an auditor will ask why a decision was made. Every published success story comes from a team or an enterprise.[^prisma], [^dynata], [^connectiverx] AI-DLC also ships light profiles for small jobs (Express, Bugfix, PoC),[^profiles] but even a light run asks a lot of questions up front. For a solo build of about a month, a lighter kit like Superpowers fits better.
+Is it only for big, multi-month projects? Mostly, yes. The full lifecycle has 5 phases and 33 stages, 14 agents, an audit trail of 145 kinds of events, and an approval gate after each stage.[^repo] That ceremony pays off when many people, many modules and months of work have to stay in sync, or when an auditor will ask why a decision was made. Every published success story comes from a team or an enterprise.[^prisma], [^dynata], [^connectiverx] AI-DLC also ships light profiles for small jobs (Express, Bugfix, PoC),[^profiles] but even a light run asks a lot of questions up front. For a solo build of about a month, a lighter kit like Superpowers fits better.
 
 | | Best for | What it costs you |
 |---|---|---|
@@ -78,7 +78,7 @@ The phases build on each other. Each one carries its decisions forward in files 
 
 ## The sub-skills that make it work
 
-These are the parts worth learning, even if you never run the full workflow.
+You can use these on their own, even without the full workflow.
 
 **Mob elaboration.** Product, development, QA and operations sit together while the AI proposes requirements and asks its questions. The team answers on the spot instead of over weeks of email. At AWS re:Invent 2025, the speakers said this takes "a matter of four hours or half a day".[^reinvent] Mob construction is the same idea for technical decisions during the build.[^aws-blog]
 
@@ -111,7 +111,7 @@ The numbers come from AWS case studies, so read them as best cases from teams th
 - **Dynata:** about a **70% reduction in development-phase time**. A full-stack feature that took 3 to 4 sprints took about 1, using a three-day workshop: requirements on day 1, design and task planning on day 2, code on day 3.[^dynata]
 - **ConnectiveRx:** "Work that previously required approximately 180 hours was completed in approximately 24 hours" per use case.[^connectiverx]
 
-All three are teams running structured, coached workshops with the decision makers in the room. That matters for the next section.
+All three are teams running structured, coached workshops with the decision makers in the room. Your own results will depend on having the decision makers in the room.
 
 ## The catch
 
@@ -126,6 +126,10 @@ All three are teams running structured, coached workshops with the decision make
 **It wants strong models.** The project recommends Claude Opus 5.5. Kim used cheaper models to save tokens and found that was a mismatch with full ceremony: pick an expensive model with the full process, or a budget model with a light profile.[^repo], [^kim]
 
 **Existing products take prep.** Undocumented specs and tacit knowledge have to be written down so the AI can read them, which can slow the start.[^hmsw]
+
+## What builders said this month
+
+We also checked what developers did with AI-DLC on GitHub and Hacker News between November 21 and December 21, 2026. Most of the activity is people wiring `aidlc-workflows` into Claude Code on their own projects, often to compare a feature built with and without it.[^koelog] One team made AI-DLC its only delivery process on December 17[^taskmigo-in] and removed it on December 20, without giving a reason in the pull request.[^taskmigo-out] Another user reported that AI-DLC's habit of asking questions clashed with the GitHub app's own rules about asking questions, and the two deadlocked.[^ghapp] It's a small sample, but it matches the catch above: the method is heavy, so try it on one project before you roll it out.
 
 <div class="diagram" role="img" aria-label="Which AI skill fits which project: Ponytail for every day work of any size, Matt Pocock's skills for engineering habits, Superpowers for a build of about a month, AI-DLC for multi-month, multi-team projects.">
 <svg viewBox="0 0 860 250" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif">
@@ -153,7 +157,7 @@ All three are teams running structured, coached workshops with the decision make
 - **Ponytail** ([DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)) is a skill that makes your agent write less code: "He says nothing. He writes one line. It works." It's useful every day, on any project size.[^ponytail]
 - **Matt Pocock's skills** ([mattpocock/skills](https://github.com/mattpocock/skills)) are small, composable skills for "real engineering - not vibe coding", the habits Matt uses every day.[^pocock]
 
-They don't compete. You can run Ponytail's habits inside any of them, use Superpowers for a one-month side project, and bring in AI-DLC when the project needs several teams to agree on what to build. The other three reels in this series go deep on each one.
+You can combine them. You can run Ponytail's habits inside any of them, use Superpowers for a one-month side project, and bring in AI-DLC when the project needs several teams to agree on what to build. The other three reels in this series go deep on each one.
 
 ## Should your team try it?
 
@@ -189,3 +193,7 @@ If this helped, share it with a friend whose team is about to start a big projec
 [^superpowers]: Jesse Vincent, obra/superpowers README. <https://github.com/obra/superpowers>
 [^ponytail]: DietrichGebert/ponytail README. <https://github.com/DietrichGebert/ponytail>
 [^pocock]: Matt Pocock, mattpocock/skills. <https://github.com/mattpocock/skills>
+[^koelog]: abe-kazuki/KoeLog, pull request 26, "Add: AI-DLC v2 (aidlc-workflows 2.11.5) for Claude Code", December 5, 2026. <https://github.com/abe-kazuki/KoeLog/pull/26>
+[^taskmigo-in]: taskmigo/taskmigo, pull request 547, "Use only AWS AI-DLC with Claude Code and remove the custom delivery process", merged December 17, 2026. <https://github.com/taskmigo/taskmigo/pull/547>
+[^taskmigo-out]: taskmigo/taskmigo, pull request 579, "Remove AWS AI-DLC from the repository", merged December 20, 2026. <https://github.com/taskmigo/taskmigo/pull/579>
+[^ghapp]: github/app, issue 6848, "App instructions conflict with AWS Labs' AI-DLC around questions", December 19, 2026. <https://github.com/github/app/issues/6848>
