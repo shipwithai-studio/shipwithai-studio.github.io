@@ -1,11 +1,11 @@
 ---
 layout: post
 title: "Matt Pocock's AI skills: the AI that grills you before it codes"
-description: "Matt Pocock's free skill pack has almost 350,000 GitHub stars, and its most popular skill writes no code at all: it interviews you. What the skills are, the sub-skills that matter, which projects they fit, and the honest pros and cons, with a source for every fact."
+description: "Matt Pocock's free skill pack has almost 350,000 GitHub stars, and its most-installed skill writes no code: it makes your AI interview you first. What the skills are, the sub-skills that matter, which projects they fit, and the honest pros and cons, with a source for every fact."
 tags: [AI skills, Claude Code, AI coding]
 reel_slug: matt-pocock-skills
 ---
-One of the most installed AI coding skills in the world writes no code at all. It's called `/grill-me`, and its whole job is to make your AI agent **interview you** before it builds anything. On skills.sh it had been installed **1,668,167 times** by December 6, 2026.[^linkly]
+An AI coding skill installed **1,668,167 times** on skills.sh (as of December 6, 2026) writes no code at all.[^linkly] It's called `/grill-me`, and it makes your agent slower on purpose: before building anything, the agent **interviews you**.
 
 It comes from [Matt Pocock's skills](https://github.com/mattpocock/skills), a free, MIT-licensed pack that the author describes as "my agent skills that I use every day to do real engineering - not vibe coding".[^readme] This is part 2 of our four-part **AI skills** series (Ponytail, Matt Pocock, Superpowers, AWS AI-DLC). It's the long version of our reel, with the source behind every number.
 
@@ -162,7 +162,9 @@ These skills fit best when **the codebase matters more than the demo**: an app o
 | Weekend prototype or throwaway script | Weak | The questions cost more than the code |
 | "Build it all while I sleep" | Weak | The skills keep you in the loop on purpose |
 
-This is our judgement from how the skills are built (the setup asks for your issue tracker, and the tickets and wayfinder skills live on it), not a size limit the author sets.[^readme] One comparison article frames it in a useful way: grill-me controls **decision ambiguity**, Superpowers controls **process variance**. Small work with open questions suits the grill. Larger work with settled decisions and many handoffs suits Superpowers. A typo needs neither.[^vs] The two overlap in planning, so that article suggests one interview layer, not both.[^vs]
+Matt's own rule of thumb, from an interview with Latent Space: use grill-me when you can plan the whole thing in one session, and wayfinder when you "can feel the fog of war in front of you".[^latent]
+
+The rest of the table is our judgement from how the skills are built (the setup asks for your issue tracker, and the tickets and wayfinder skills live on it), not a size limit the author sets.[^readme] One comparison article frames it in a useful way: grill-me controls **decision ambiguity**, Superpowers controls **process variance**. Small work with open questions suits the grill. Larger work with settled decisions and many handoffs suits Superpowers. A typo needs neither.[^vs] The two overlap in planning, so that article suggests one interview layer, not both.[^vs]
 
 ### Across our AI skills series
 
@@ -174,6 +176,8 @@ This is our judgement from how the skills are built (the setup asks for your iss
 | **AWS AI-DLC** (part 4) | Multi-month, large-scale, team or enterprise work |
 
 ## Pros and cons
+
+AI Hero, Matt's own company, collects reviews of the pack. Its page shows 13 quotes from October 13 to December 3, 2026: 5 positive, 6 mixed and 2 critical. Since AI Hero picks the quotes, treat it as a sample, not a survey.[^reviews] Grill-me is the skill reviewers praise most often ("grill-me was the most useful"), and the complaints are about size and cost: "quite a few of Matt Pocock's skills are overkill", and one tester found "/tdd was about 4x the cost for the same result" in their small test.[^reviews]
 
 **Pros**
 
@@ -187,6 +191,7 @@ This is our judgement from how the skills are built (the setup asks for your iss
 
 - **Slower to start.** Grilling sessions can run 45 minutes.[^bara] That's the point, but it's a real cost on small tasks.
 - **A lot of questions.** If you don't know the answers yet, the grill will show it.
+- **Overkill on small tasks, and more tokens.** Reviewers call some skills overkill for small jobs, and one saw `/tdd` cost about four times as much in a small test.[^reviews]
 - **It updates itself.** The Claude Code and Codex plugins auto-update, so behaviour can change without you re-reading the skills. Pin a commit with `npx skills` if you need stability.[^readme][^review]
 - **Best with an issue tracker.** Specs, tickets and wayfinder maps live on GitHub, GitLab or local markdown files, so set that up first.[^readme]
 - **Some skills touch your repo for real.** Several run `gh` against your repositories, and the wizard skill can handle secrets. Try it in a throwaway repo first.[^review]
@@ -216,7 +221,7 @@ Before installing any third-party skill, scan it. Our [SkillSpector post](/blog/
 2. Next time you start a change, type `/grill-with-docs` before anything else, and answer honestly.
 3. Run `/improve-codebase-architecture` once this week and fix the top candidate.
 
-**Get grilled first. Then ship.** For the rest of the setup (rulebook, guardrails, memory), read [Onboard your AI coding agent](/blog/2026/12/onboard-your-ai-coding-agent/).
+Next time, let your AI ask first. For the rest of the setup (rulebook, guardrails, memory), read [Onboard your AI coding agent](/blog/2026/12/onboard-your-ai-coding-agent/).
 
 ## References
 
@@ -232,4 +237,6 @@ Before installing any third-party skill, scan it. Our [SkillSpector post](/blog/
 [^pragmatic]: Gergely Orosz, "AI Skills with Matt Pocock", The Pragmatic Engineer, September 17, 2026. <https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock>
 [^bara]: Marc Bara, "The AI Coding Repo That Went Viral Because It Adds Friction", Medium, May 16, 2026. <https://medium.com/@marc.bara.iniesta/the-ai-coding-repo-that-went-viral-because-it-adds-friction-e2b5c4d2fcc2>
 [^review]: AI Agents UK, "Matt Pocock Skills Review 2026: Install, Grill-Me, TDD" (desk check; 27 plugin skills, pros and cons), December 2026. <https://aiagents.org.uk/mattpocock-skills-review/>
+[^latent]: Richard MacManus, "The wayfinder skill" (interview with Matt Pocock), Latent Space, August 2026. <https://latent.space/p/wayfinder-skill>
+[^reviews]: AI Hero, "Matt Pocock's skills reviews" (13 quotes, October 13 to December 3, 2026), accessed December 21, 2026. <https://aiheroreviews.com/skills/>
 [^vs]: claudeskills.info, "Grill Me vs Superpowers workflow", July 2026. <https://claudeskills.info/blog/grill-me-vs-superpowers-workflow/>
