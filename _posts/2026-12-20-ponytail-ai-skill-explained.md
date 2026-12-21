@@ -1,13 +1,15 @@
 ---
 layout: post
 title: "Ponytail explained: the AI skill that makes your coding agent write less code"
-description: "An AI agent wrote 335 lines for a date picker; with Ponytail it wrote 10. What the 217K-star 'lazy senior dev' skill is, how its ladder works, its five commands, where it fits by project size, and the honest catch, with every source cited. Part 1 of our AI skills series."
+description: "One developer logged 1,686 AI coding sessions and only two skills stayed in daily use. Ponytail was one. What the 217K-star 'lazy senior dev' skill does, how it decides, its commands, where it fits by project size, and its limits, with every source cited. Part 1 of our AI skills series."
 tags: [AI coding, Claude Code, AI skills]
 reel_slug: ponytail
 ---
-You ask an AI coding agent for a date picker. It installs a library or builds a whole calendar by hand: **335 lines**. A senior developer would reuse the input component the project already has, set it to `type="date"`, and let the browser bring the calendar: **10 lines**.[^readme]
+In December 2026 a developer on DEV logged how they used AI coding skills across 1,686 sessions and five tools (Claude Code, Codex, Copilot CLI and two others). They had installed almost every popular `SKILL.md`. After 10.6 days only two public skills were still in daily use: Worktrunk and Ponytail.[^naresh]
 
-That gap is the whole idea behind **Ponytail**, an open-source "lazy senior dev" skill for AI coding agents. It is the first part of our four-part series on AI skills. Parts 2 to 4 cover Matt Pocock's skills, Superpowers and AWS AI-DLC. This post is the long version of our reel, with the source behind every number.
+Here is what Ponytail does. You ask an AI coding agent for a date picker. It installs a library or builds a whole calendar by hand: **335 lines**. A senior developer would reuse the input component the project already has, set it to `type="date"`, and let the browser bring the calendar: **10 lines**.[^readme]
+
+That gap is the idea behind **Ponytail**, an open-source "lazy senior dev" skill for AI coding agents. It is the first part of our four-part series on AI skills. Parts 2 to 4 cover Matt Pocock's skills, Superpowers and AWS AI-DLC. This post is the long version of our reel, with the source behind every number.
 
 <div class="stills">
   <img src="/assets/blog/ponytail/hook.jpg" alt="Reel slide: 335 lines for a date picker. A senior writes 10. An eager AI agent next to a pile of code faces a calm senior dev with a ponytail." loading="lazy">
@@ -21,7 +23,7 @@ That gap is the whole idea behind **Ponytail**, an open-source "lazy senior dev"
 |---|---|
 | **What it is** | One prompt (a `SKILL.md`) that tells your agent to write the smallest change that fully solves the task, plus five commands for review, audit and ticket-to-PR work[^readme][^skill] |
 | **Who made it** | Dietrich Gebert, MIT licence, repo `DietrichGebert/ponytail`[^readme] |
-| **How popular** | 216,878 GitHub stars and 12,771 forks, six months after it was created on 12 June 2026[^api] |
+| **How popular** | 217,211 GitHub stars on 21 December 2026, six months after it was created on 12 June 2026[^api] |
 | **Where it runs** | Claude Code, Codex, Copilot, Cursor, Gemini, OpenCode and others, about 20 agents in total[^readme] |
 | **Best for** | Any project size, every coding day, and most of all new features and UI work where agents love to overbuild[^copes] |
 | **Not for** | Docs and other writing, product decisions, and (in its strictest mode) specs you've already settled[^copes] |
@@ -149,6 +151,16 @@ Ponytail is a **coding habit**, not a project process. It decides *how much code
 | Backend CRUD in a tidy codebase | Small gain: in the June benchmark these landed at about the same size with or without it[^copes] | `lite`, or just `/ponytail-review` |
 | Docs, READMEs, product decisions | Poor fit: "built for code", and it can't tell whether an abstraction is a promised public API[^copes] | Use a writing skill, and a human for product calls |
 
+## Tips from people who use it daily
+
+The developer who logged 1,686 sessions kept Ponytail but noted three things to watch:[^naresh]
+
+- **It's always loaded.** In their setup the skill is about 874 tokens, roughly 18% of the startup prompt.
+- **It cuts hard while you brainstorm.** They switch to `/ponytail lite` for open-ended prototyping.
+- **Vague prompts get minimal code.** If you need audit logs or multi-tenancy, say so in the prompt, or it won't build them.
+
+They also make a point worth repeating: just telling a model to "write concise code" doesn't do the same job, because Ponytail has the agent check callers and reuse existing code while keeping validation and security checks.[^naresh] In the author's benchmark Ponytail 5 was cheaper than no skill on 30 of 38 tasks, so it was not cheaper on the other 8.[^bench]
+
 ## How to try it safely
 
 1. **Install from the official source only.** In Claude Code: `/plugin marketplace add DietrichGebert/ponytail`, then `/plugin install ponytail@ponytail`. For other agents, copy `AGENTS.md` into your project or follow the repo's `INSTALL.md`.[^readme]
@@ -174,7 +186,8 @@ If you want to build or vet your own skills, our open [ai-skills workspace](http
 
 [^readme]: Dietrich Gebert, "Ponytail" README (v5.4), GitHub, read 20 December 2026. <https://github.com/DietrichGebert/ponytail>
 [^skill]: Dietrich Gebert, `skills/ponytail/SKILL.md`, GitHub, read 20 December 2026. <https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md>
-[^api]: GitHub REST API, repository `DietrichGebert/ponytail` (stargazers_count 216,878, forks_count 12,771, created_at 2026-06-12), read 20 December 2026. <https://github.com/DietrichGebert/ponytail>
+[^naresh]: Naresh, "The Two AI Coding Skills That Survived 1,686 Sessions: Worktrunk and Ponytail", DEV Community, 13 December 2026. <https://dev.to/nareshh74/the-two-ai-coding-skills-that-survived-1686-sessions-worktrunk-and-ponytail-1d7>
+[^api]: GitHub REST API, repository `DietrichGebert/ponytail` (stargazers_count 217,211, created_at 2026-06-12), read 21 December 2026. <https://github.com/DietrichGebert/ponytail>
 [^bench]: Dietrich Gebert, "Agentic benchmark" results, 7 October 2026. <https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md>
 [^eberhardt]: Colin Eberhardt, "Ponytail? YAGNI!", Scott Logic blog, 16 June 2026. <https://blog.scottlogic.com/2026/06/16/ponytail-yagni-and-the-problem-with-prompt-benchmarks.html>
 [^infoq]: Steef-Jan Wiggers, "Ponytail Agent Skill Corrects its Own Benchmark after Contributor Challenge", InfoQ, 5 August 2026. <https://infoq.com/news/2026/08/ponytail-agent-skill-benchmark>
