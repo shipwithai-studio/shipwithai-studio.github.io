@@ -12,7 +12,7 @@ This post is the long version of our reel, with a source for every fact.
 <div class="stills">
   <img src="/assets/blog/grok-mac-vm/hook.jpg" alt="Reel slide: Every agent gets an M5 Mac? Docs: no M5. A chip under a magnifier." loading="lazy">
   <img src="/assets/blog/grok-mac-vm/loop.jpg" alt="Reel slide: Bug in, video out. Bug in Slack, agent builds in Xcode, pull request with a screen recording." loading="lazy">
-  <img src="/assets/blog/grok-mac-vm/limits.jpg" alt="Reel slide: Where it stops. It can build, run the simulator and record a video. Not yet: real iPhones, code signing, App Store upload." loading="lazy">
+  <img src="/assets/blog/grok-mac-vm/limits.jpg" alt="Reel slide: Where it stops. It can build, run the simulator and record a video. Not yet: real iPhones, code signing, your own Mac." loading="lazy">
 </div>
 
 ## The short answer
