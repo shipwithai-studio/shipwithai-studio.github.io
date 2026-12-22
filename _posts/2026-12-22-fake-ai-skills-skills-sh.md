@@ -34,7 +34,7 @@ The leaderboard ranks skills by installs. According to JFrog, the site's own FAQ
 
 | What the listing showed | What was behind it |
 |---|---|
-| Rank 1 on Trending: `vercel-react-best-practices`, 67,300 installs | Part of the campaign, served from a free `surge[.]sh` site. The word "vercel" was in the site's name, but it had nothing to do with Vercel.[^jfrog] |
+| Rank 1 on Trending: `vercel-react-best-practices`, 67,300 installs | Part of the campaign, served from a free `surge[.]sh` site. The word "vercel" was in the site's name, but it isn't a Vercel service. Vercel's own skill has the same name.[^jfrog] |
 | About 101 million installs across the `surge[.]sh` skills | JFrog says the counts look artificial, and adds: "We can't prove these numbers are fake, since we can't see the telemetry behind them."[^jfrog] |
 | A real skill, `teach` from `mattpocock/skills`, at rank 3,238 on the Hot list with 124 installs that hour | It sat below a fake with 12 installs.[^jfrog] |
 
@@ -83,7 +83,7 @@ Skills.sh shows results from three scanners: Gen, Socket and Snyk. The `surge[.]
 | Socket | 3,752 | 407 | 511 | 657 |
 | Snyk | 3,041 | 114 | 1,722 | 450 |
 
-One skill with the confirmed loader, `azure-upgrade`, was rated Safe by all three. JFrog's conclusion: "A Safe rating on a skill page is not evidence that a skill is safe."[^jfrog] A failed audit didn't take a skill off the list either, which the skills.sh team has said is a fair criticism.[^hn]
+One skill with the confirmed loader was rated Safe by all three. It was called `azure-upgrade` and came from a repository named `glade2059/godot-gdscript-kit`. Microsoft publishes a [real skill with the same name](https://www.skills.sh/microsoft/azure-skills/azure-upgrade), which isn't part of this. JFrog's conclusion: "A Safe rating on a skill page is not evidence that a skill is safe."[^jfrog] A failed audit didn't take a skill off the list either, which the skills.sh team has said is a fair criticism.[^hn]
 
 Scanning is still worth doing, because it does catch some of them. Treat a bad result as a reason to stop, and a good result as one check among several.
 
