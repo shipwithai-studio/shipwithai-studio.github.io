@@ -2,6 +2,14 @@
 # automatically (and drops the cover into assets/reels/<slug>.jpg). Leave a link empty if the
 # reel isn't on that platform. A blog post shows up on the reel's card when its front matter
 # has `reel_slug: <slug>`.
+- slug: grok-mac-vm
+  title: "Grok's cloud Mac for AI agents: what's real (no M5)"
+  date: 2026-12-22
+  blurb: "On December 17, Grok Build (the app that used to be Cursor) started giving each cloud agent its own virtual Mac with Xcode and the iPhone…"
+  instagram: https://www.instagram.com/reel/DhPXSp6RKYX/
+  youtube: https://youtube.com/shorts/AbT56kcw1us
+  facebook: https://www.facebook.com/reel/1140872488945759/
+  x:
 - slug: ai-security-risk
   title: "Human vs AI agent: is coding without AI a security risk?"
   date: 2026-12-20
