@@ -2,6 +2,14 @@
 # automatically (and drops the cover into assets/reels/<slug>.jpg). Leave a link empty if the
 # reel isn't on that platform. A blog post shows up on the reel's card when its front matter
 # has `reel_slug: <slug>`.
+- slug: aws-ai-dlc
+  title: "AWS AI-DLC explained: 3 months of work in 3 days"
+  date: 2026-12-22
+  blurb: "In an AWS workshop, one team finished 160 story points, about three months of planned work, in three days (AWS case study, Mediaocean's Prisma)."
+  instagram: https://www.instagram.com/reel/DhPkMjOsrWk/
+  youtube: https://youtube.com/shorts/nE4NMd4uxA8
+  facebook:
+  x:
 - slug: grok-mac-vm
   title: "Grok's cloud Mac for AI agents: what's real (no M5)"
   date: 2026-12-22
