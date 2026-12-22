@@ -2,6 +2,30 @@
 # automatically (and drops the cover into assets/reels/<slug>.jpg). Leave a link empty if the
 # reel isn't on that platform. A blog post shows up on the reel's card when its front matter
 # has `reel_slug: <slug>`.
+- slug: claude-opus-sonnet-5-6
+  title: "Claude Opus 5.6 vs Sonnet 5.6: what got better, what didn't"
+  date: 2026-12-22
+  blurb: "Anthropic launched both on December 21. We checked its four claims:"
+  instagram: https://www.instagram.com/reel/DhPkhNKppRR/
+  youtube: https://youtube.com/shorts/Rsh2Bn8AZgk
+  facebook: https://www.facebook.com/reel/1537810554934380/
+  x:
+- slug: aws-ai-dlc
+  title: "AWS AI-DLC explained: 3 months of work in 3 days"
+  date: 2026-12-22
+  blurb: "In an AWS workshop, one team finished 160 story points, about three months of planned work, in three days (AWS case study, Mediaocean's Prisma)."
+  instagram: https://www.instagram.com/reel/DhPkMjOsrWk/
+  youtube: https://youtube.com/shorts/nE4NMd4uxA8
+  facebook:
+  x:
+- slug: grok-mac-vm
+  title: "Grok's cloud Mac for AI agents: what's real (no M5)"
+  date: 2026-12-22
+  blurb: "On December 17, Grok Build (the app that used to be Cursor) started giving each cloud agent its own virtual Mac with Xcode and the iPhone…"
+  instagram: https://www.instagram.com/reel/DhPXSp6RKYX/
+  youtube: https://youtube.com/shorts/AbT56kcw1us
+  facebook: https://www.facebook.com/reel/1140872488945759/
+  x:
 - slug: ai-security-risk
   title: "Human vs AI agent: is coding without AI a security risk?"
   date: 2026-12-20
