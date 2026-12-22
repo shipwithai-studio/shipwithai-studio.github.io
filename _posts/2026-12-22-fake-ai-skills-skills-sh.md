@@ -1,25 +1,25 @@
 ---
 layout: post
 title: "The #1 trending AI skill was a fake. How to check yours"
-description: "About 9,100 malicious AI agent skills flooded the skills.sh directory in December 2026, and one confirmed fake passed all three security scanners. What happened, who is affected, what has been fixed, and how to check your computer."
+description: "About 10,000 malicious AI agent skills flooded the skills.sh directory in December 2026, and one confirmed fake passed all three security scanners. What happened, who is affected, what has been fixed, and how to check your computer."
 tags: [AI agents, Security, Agent skills]
 reel_slug: fake-skills-leaderboard
 ---
-On December 21, 2026, the top trending skill on skills.sh, a popular directory of add-ons for AI coding agents, was a fake. Security firm JFrog traced it to a campaign it calls **LeaderboardCoup** and counted about **9,100 malicious skills** in total.[^jfrog]
+On December 21, 2026, the top trending skill on skills.sh, a popular directory of add-ons for AI coding agents, was a fake. Security firm JFrog traced it to a campaign it calls **LeaderboardCoup** and counted about 9,100 malicious skills that day. By December 22 the count was about **10,000**.[^jfrog]
 
 Viral posts about this are mostly right, but some of what they say is already out of date. This is the longer version of our reel: what was confirmed, what has been fixed, and how to check your own computer.
 
 <div class="stills">
   <img src="/assets/blog/fake-skills-leaderboard/hook.jpg" alt="Reel slide: The number 1 AI skill was a fake. The top row of a leaderboard turns over to show a mask." loading="lazy">
-  <img src="/assets/blog/fake-skills-leaderboard/who.jpg" alt="Reel slide: Who it hits. It runs on Windows and WSL and quits on a Mac." loading="lazy">
+  <img src="/assets/blog/fake-skills-leaderboard/who.jpg" alt="Reel slide: Who it hits. Windows and WSL lose saved passwords, cookies and wallets. Macs only leak device details." loading="lazy">
   <img src="/assets/blog/fake-skills-leaderboard/check.jpg" alt="Reel slide: Check yours. List your skills, compare with JFrog's list, delete any match." loading="lazy">
 </div>
 
 ## The short answer
 
-- **Did you install a skill from skills.sh recently?** Check where it came from. The fakes came from `surge[.]sh` sites and from new GitHub repositories with names ending in `-kit`.[^vercel]
+- **Did you install a skill from skills.sh recently?** Check where it came from. Most fakes came from `surge[.]sh` sites and from new GitHub repositories with names ending in `-kit`.[^vercel] The newest ones used temporary Cloudflare addresses.[^jfrog]
 - **On Windows, or Linux with a Windows drive attached (WSL included):** if you find a match, treat the computer as possibly compromised.[^vercel]
-- **On a Mac, or Linux without a Windows drive:** the malware JFrog analyzed exits without doing anything. Delete the skill anyway.[^jfrog]
+- **On a Mac, or Linux without a Windows drive:** the password stealer isn't installed. Newer versions do send details about the computer to the attackers, so delete the skill there too.[^jfrog]
 - **Never installed a third-party skill?** This campaign needs one of its skills on your machine, so there's nothing to clean up.
 
 ## First, what is a skill?
@@ -38,7 +38,7 @@ The leaderboard ranks skills by installs. According to JFrog, the site's own FAQ
 | About 101 million installs across the `surge[.]sh` skills | JFrog says the counts look artificial, and adds: "We can't prove these numbers are fake, since we can't see the telemetry behind them."[^jfrog] |
 | A real skill, `teach` from `mattpocock/skills`, at rank 3,238 on the Hot list with 124 installs that hour | It sat below a fake with 12 installs.[^jfrog] |
 
-The campaign came in two waves: 3,778 skills on 33 `surge[.]sh` sites, then 5,327 skills in 448 GitHub repositories. JFrog confirmed the malicious loader in 347 of those repositories. The other 101 were deleted or made private before it could check.[^jfrog] That's why earlier articles quote smaller totals, such as 4,980.[^thn]
+The campaign came in two waves: 3,778 skills on 33 `surge[.]sh` sites, then 6,247 skills in 488 GitHub repositories. JFrog confirmed the malicious loader in 349 of those repositories (4,628 skills). The other 139 were gone before it could check. It fully analyzed six of the `surge[.]sh` skills and counted the rest from the sites' own lists.[^jfrog] That's why earlier articles quote smaller totals, such as 4,980.[^thn]
 
 ## What a fake skill does
 
@@ -59,8 +59,8 @@ The campaign came in two waves: 3,778 skills on 33 `surge[.]sh` sites, then 5,32
   </g>
   <g stroke="#E2E8F0" stroke-width="2"><line x1="168" y1="95" x2="188" y2="95"/><line x1="336" y1="95" x2="356" y2="95"/><line x1="504" y1="95" x2="524" y2="95"/><line x1="672" y1="95" x2="692" y2="95"/></g>
   <rect x="356" y="172" width="316" height="44" rx="10" fill="#1A2A1F" stroke="#34D399" stroke-width="2"/>
-  <text x="514" y="199" text-anchor="middle" font-size="14" font-weight="700" fill="#34D399">Mac or plain Linux: stops after step 3</text>
-  <text x="20" y="235" font-size="13" fill="#94A3B8">Based on JFrog's analysis, December 21, 2026.</text>
+  <text x="514" y="199" text-anchor="middle" font-size="14" font-weight="700" fill="#34D399">Mac, plain Linux: no steps 4 or 5</text>
+  <text x="20" y="235" font-size="13" fill="#94A3B8">Based on JFrog's analysis, updated December 22, 2026.</text>
 </svg>
 </div>
 
@@ -71,17 +71,19 @@ The campaign came in two waves: 3,778 skills on 33 `surge[.]sh` sites, then 5,32
 
 It looks up its control server through an Ethereum smart contract, a trick known as EtherHiding, which is harder to take down than an ordinary web address.[^thn]
 
+On a Mac or plain Linux, early versions did nothing. Versions from midday UTC on December 21 send the computer's name, username, operating system and basic hardware details to the attackers. JFrog found no password stealer installed there.[^jfrog]
+
 **How many people were hit?** Nobody has published a number. The Hacker News reported that no victims had been observed when it wrote its story.[^thn] The install counts can't answer the question, because they look inflated.
 
 ## Why the Safe badges didn't catch it
 
-Skills.sh shows results from three scanners: Gen, Socket and Snyk. The `surge[.]sh` wave was never scanned at all. JFrog recorded these results for the 5,327 skills in the GitHub wave:[^jfrog]
+Skills.sh shows results from three scanners: Gen, Socket and Snyk. The `surge[.]sh` wave was never scanned at all. JFrog recorded these results for the 6,247 skills in the GitHub wave:[^jfrog]
 
 | Scanner | Safe | Suspicious | Malicious | No result |
 |---|---|---|---|---|
-| Gen Agent Trust Hub | 5,194 | 128 | 3 | 2 |
-| Socket | 3,752 | 407 | 511 | 657 |
-| Snyk | 3,041 | 114 | 1,722 | 450 |
+| Gen Agent Trust Hub | 6,066 | 172 | 5 | 4 |
+| Socket | 4,212 | 461 | 628 | 946 |
+| Snyk | 3,383 | 118 | 2,117 | 629 |
 
 One skill with the confirmed loader was rated Safe by all three. It was called `azure-upgrade` and came from a repository named `glade2059/godot-gdscript-kit`. Microsoft publishes a [real skill with the same name](https://www.skills.sh/microsoft/azure-skills/azure-upgrade), which isn't part of this. JFrog's conclusion: "A Safe rating on a skill page is not evidence that a skill is safe."[^jfrog] A failed audit didn't take a skill off the list either, which the skills.sh team has said is a fair criticism.[^hn]
 
@@ -94,9 +96,9 @@ This is where the viral posts are out of date. Vercel, which runs skills.sh, pub
 | Claim in viral posts | What we found (December 22) |
 |---|---|
 | "Vercel still hasn't responded" | It has. It removed the `surge[.]sh` sources from the leaderboards and search, and blocked them from being indexed again.[^vercel] |
-| "Nothing is blocking it" | Partly fixed. A member of the skills.sh team says GitHub has started removing the malicious repositories.[^hn] Vercel is still investigating the GitHub skills.[^vercel] |
+| "Nothing is blocking it" | Partly fixed. GitHub removed the repositories JFrog found, so those skills can't be installed any more. New ones keep appearing, some through temporary Cloudflare web addresses.[^jfrog] |
 | "The top 3,237 are all fake" | Close. JFrog says campaign skills filled almost all of the top of the lists. A real skill at rank 3,238 is its example, not a hard border.[^jfrog] |
-| "Your PC is at risk" | Only if one of these skills is installed, and the malware analyzed so far needs Windows or a mounted Windows drive.[^jfrog] |
+| "Your PC is at risk" | Only if one of these skills is installed. The password stealer needs Windows or a mounted Windows drive.[^jfrog] |
 
 Skills that haven't been scanned now carry a warning on their page.[^vercel] The team also says it will change the leaderboard to show only fully scanned results.[^hn]
 
@@ -154,7 +156,7 @@ You can also write your own. Several developers discussing the news said they do
 
 ## References
 
-[^jfrog]: Yair Benamou and David Cohen, JFrog Security Research, "LeaderboardCoup - Massive skills.sh campaign uses 4,000+ 'top rated' malicious skills to deliver a Windows infostealer", December 21, 2026. <https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/>
+[^jfrog]: Yair Benamou and David Cohen, JFrog Security Research, "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ 'top rated' malicious skills to deliver a Windows infostealer", December 21, 2026, updated December 22. <https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/>
 [^vercel]: Vercel, "Security bulletin: Malicious agent skills listed on skills.sh", December 21, 2026. <https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh>
 [^thn]: The Hacker News, "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer", December 21, 2026. <https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html>
 [^hn]: Hacker News discussion of the JFrog report, including a status update from a skills.sh team member at Vercel, December 21, 2026. <https://news.ycombinator.com/item?id=50992330>
