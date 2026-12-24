@@ -20,13 +20,15 @@ Some headlines make this sound like a national blackout. It isn't one. The inter
 | Who | What is paused | Dates |
 |---|---|---|
 | ASIC (company regulator) | Online registers, portals and lodgements | 5pm Dec 23 to 9am Jan 4 [^asic] |
-| Tax office (ATO) | Some services, including the Australian Business Register (ABN) site, the director ID site and the legal database | Dec 24 to Jan 4 [^ato] |
+| Tax office (ATO) | Some services, including applying for and managing ABNs (business numbers) and director IDs, and online tax file number applications | Dec 24 to Jan 4 [^ato] |
 | Department of Finance | AusTender, the government tender site | 5pm Dec 24 to 5pm Jan 3 [^itnews] |
 | Treasury | Foreign investment portal | Until Jan 4 [^sbs] |
 | business.gov.au | Grants portal, Business Registration Service, Employment Contract Tool | Until Jan 4 [^sbs] |
 | Employment department | Apprenticeship data system, Commonwealth Prac Payments portal, Trades Recognition portal and others | From Dec 24, no end date given [^sbs] [^abc] |
 
 One group of tax office services, those for non-residents, is off "until further notice". [^ato]
+
+This table is a selection. On December 24 the federal opposition said more than 100 government services had been taken offline. We haven't found an official list or count to confirm that number. Agencies call the pauses precautionary. [^count]
 
 ## What still works
 
@@ -69,9 +71,9 @@ Every login page, portal and server that faces the internet is a way in that som
   <g font-size="15" font-weight="700" text-anchor="middle" fill="#0B1220">
     <g fill="#FFD166"><rect x="34" y="70" width="112" height="70" rx="8"/><rect x="159" y="70" width="112" height="70" rx="8"/><rect x="284" y="70" width="112" height="70" rx="8"/><rect x="34" y="156" width="112" height="70" rx="8"/><rect x="159" y="156" width="112" height="70" rx="8"/><rect x="284" y="156" width="112" height="70" rx="8"/><rect x="484" y="70" width="112" height="70" rx="8"/><rect x="609" y="70" width="112" height="70" rx="8"/></g>
     <g fill="#26335C"><rect x="734" y="70" width="112" height="70" rx="8"/><rect x="484" y="156" width="112" height="70" rx="8"/><rect x="609" y="156" width="112" height="70" rx="8"/><rect x="734" y="156" width="112" height="70" rx="8"/></g>
-    <text x="90" y="110">Lodge tax</text><text x="215" y="110">Pay tax</text><text x="340" y="110">Registers</text><text x="90" y="196">Tenders</text><text x="215" y="196">Grants</text><text x="340" y="196">ABN site</text>
+    <text x="90" y="110">Lodge tax</text><text x="215" y="110">Pay tax</text><text x="340" y="110">Registers</text><text x="90" y="196">Tenders</text><text x="215" y="196">Grants</text><text x="340" y="196">ABN admin</text>
     <text x="540" y="110">Lodge tax</text><text x="665" y="110">Pay tax</text>
-    <g fill="#94A3B8"><text x="790" y="110">Registers</text><text x="540" y="196">Tenders</text><text x="665" y="196">Grants</text><text x="790" y="196">ABN site</text></g>
+    <g fill="#94A3B8"><text x="790" y="110">Registers</text><text x="540" y="196">Tenders</text><text x="665" y="196">Grants</text><text x="790" y="196">ABN admin</text></g>
   </g>
   <g text-anchor="middle" font-size="16" fill="#E2E8F0"><text x="215" y="264">Every lit box needs watching</text><text x="665" y="264">Same small team, less to watch</text></g>
 </svg>
@@ -100,12 +102,13 @@ For the full account checklist, read [our guide to locking down your accounts]({
 ## References
 
 [^asic]: ASIC, [Statement: temporary changes to ASIC online services](https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services), December 23, 2026.
-[^ato]: Australian Taxation Office, [ATO systems December 2026 to January 2027](https://www.ato.gov.au/online-services/ato-systems-december-2026-to-january-2027).
+[^ato]: Australian Taxation Office, [ATO systems December 2026 to January 2027](https://www.ato.gov.au/online-services/ato-systems-december-2026-to-january-2027), updated December 24, 2026.
 [^atomedia]: Australian Taxation Office, [ATO takes precautionary steps to strengthen system security](https://www.ato.gov.au/media-centre/ato-takes-precautionary-steps-to-strengthen-system-security), updated December 23, 2026.
 [^itnews]: iTnews, [ASIC, Finance, ATO to pause some online services for over a week](https://www.itnews.com.au/news/asic-finance-ato-to-pause-some-online-services-for-over-a-week-631249), December 2026.
 [^sbs]: SBS News, [Government services to go offline over Christmas amid heightened cyber attack risk](https://www.sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56), December 23, 2026.
 [^abc]: ABC News, [ASIC, government agencies to go offline to avoid cyber attack over holiday period](https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722), December 23, 2026.
 [^pm]: Prime Minister of Australia, [Press conference, Sydney](https://www.pm.gov.au/media/press-conference-sydney-42), December 22, 2026.
 [^acsc]: Australian Cyber Security Centre, [Get cyber ready before Christmas](https://www.cyber.gov.au/news/get-cyber-ready-before-christmas).
+[^count]: Internewscast, [100 government services offline after cyberattacks, Albanese pressed](https://internewscast.com/news/100-government-services-offline-after-cyberattacks-albanese-pressed/), December 24, 2026.
 [^pmda]: PMDA (Japan), [Notice on online service suspensions over New Year](https://www.pmda.go.jp/about-pmda/news-release/0110.html) (in Japanese), December 21, 2026.
 [^basel]: Canton of Basel-Stadt, [Access to online services from abroad limited over the holidays](https://www.bs.ch/medienmitteilungen/2026-kanton-basel-stadt-schraenkt-ueber-die-festtage-den-zugriff-auf-online-dienste-aus-dem-ausland-ein) (in German), December 22, 2026.
