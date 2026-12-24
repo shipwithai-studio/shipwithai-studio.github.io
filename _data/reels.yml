@@ -2,6 +2,14 @@
 # automatically (and drops the cover into assets/reels/<slug>.jpg). Leave a link empty if the
 # reel isn't on that platform. A blog post shows up on the reel's card when its front matter
 # has `reel_slug: <slug>`.
+- slug: australia-offline
+  title: "Why Australia Switched Off Government Websites for Christmas"
+  date: 2026-12-24
+  blurb: "Several Australian agencies switched off some of their online services on purpose. The company regulator ASIC closed its registers and portals…"
+  instagram: https://www.instagram.com/reel/DhUmll9IICM/
+  youtube: https://youtube.com/shorts/resbiusc6qw
+  facebook: https://www.facebook.com/reel/1204608395471467/
+  x:
 - slug: fake-skills-leaderboard
   title: "The trending AI skill was a fake. Check yours"
   date: 2026-12-22
