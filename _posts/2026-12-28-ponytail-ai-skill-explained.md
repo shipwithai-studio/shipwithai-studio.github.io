@@ -182,7 +182,7 @@ If you want to build or vet your own skills, our open [ai-skills workspace](http
 
 ---
 
-*Part 1 of 4 in our AI skills series. Next: Matt Pocock's skills, then Superpowers, then AWS AI-DLC.*
+*Part 1 of 4 in our AI skills series. Next: Matt Pocock's skills, then Superpowers, then [AWS AI-DLC](/blog/2026/12/aws-ai-dlc-explained/).*
 
 [^readme]: Dietrich Gebert, "Ponytail" README (v5.4), GitHub, read 20 December 2026. <https://github.com/DietrichGebert/ponytail>
 [^skill]: Dietrich Gebert, `skills/ponytail/SKILL.md`, GitHub, read 20 December 2026. <https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md>
