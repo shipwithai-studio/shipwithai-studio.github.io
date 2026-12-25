@@ -2,6 +2,54 @@
 # automatically (and drops the cover into assets/reels/<slug>.jpg). Leave a link empty if the
 # reel isn't on that platform. A blog post shows up on the reel's card when its front matter
 # has `reel_slug: <slug>`.
+- slug: nvidia-noca
+  title: "Nvidia NOCA Explained: The AI Agent That Has to Prove It"
+  date: 2026-12-25
+  blurb: "NOCA stands for NVIDIA-Labs Open Computer Agent. It works a computer through apps, a browser and a terminal. Nvidia supplies the software around…"
+  instagram: https://www.instagram.com/reel/DhYWon1uhE7/
+  youtube: https://youtube.com/shorts/-32JB5PZMFc
+  facebook: https://www.facebook.com/reel/1212162045105145/
+  x:
+- slug: australia-offline
+  title: "Why Australia Switched Off Government Websites for Christmas"
+  date: 2026-12-24
+  blurb: "Several Australian agencies switched off some of their online services on purpose. The company regulator ASIC closed its registers and portals…"
+  instagram: https://www.instagram.com/reel/DhUmll9IICM/
+  youtube: https://youtube.com/shorts/resbiusc6qw
+  facebook: https://www.facebook.com/reel/1204608395471467/
+  x:
+- slug: fake-skills-leaderboard
+  title: "The trending AI skill was a fake. Check yours"
+  date: 2026-12-22
+  blurb: "Security firm JFrog found about 9,100 malicious skills in Vercel's public skills directory on December 21, and about 10,000 by December 22. The #1…"
+  instagram: https://www.instagram.com/reel/DhQ1P0sTGIr/
+  youtube: https://youtube.com/shorts/X_hgy0vnCaw
+  facebook: https://www.facebook.com/reel/1866789601226947/
+  x:
+- slug: claude-opus-sonnet-5-6
+  title: "Claude Opus 5.6 vs Sonnet 5.6: what got better, what didn't"
+  date: 2026-12-22
+  blurb: "Anthropic launched both on December 21. We checked its four claims:"
+  instagram: https://www.instagram.com/reel/DhPkhNKppRR/
+  youtube: https://youtube.com/shorts/Rsh2Bn8AZgk
+  facebook: https://www.facebook.com/reel/1537810554934380/
+  x:
+- slug: aws-ai-dlc
+  title: "AWS AI-DLC explained: 3 months of work in 3 days"
+  date: 2026-12-22
+  blurb: "In an AWS workshop, one team finished 160 story points, about three months of planned work, in three days (AWS case study, Mediaocean's Prisma)."
+  instagram: https://www.instagram.com/reel/DhPkMjOsrWk/
+  youtube: https://youtube.com/shorts/nE4NMd4uxA8
+  facebook:
+  x:
+- slug: grok-mac-vm
+  title: "Grok's cloud Mac for AI agents: what's real (no M5)"
+  date: 2026-12-22
+  blurb: "On December 17, Grok Build (the app that used to be Cursor) started giving each cloud agent its own virtual Mac with Xcode and the iPhone…"
+  instagram: https://www.instagram.com/reel/DhPXSp6RKYX/
+  youtube: https://youtube.com/shorts/AbT56kcw1us
+  facebook: https://www.facebook.com/reel/1140872488945759/
+  x:
 - slug: ai-security-risk
   title: "Human vs AI agent: is coding without AI a security risk?"
   date: 2026-12-20
