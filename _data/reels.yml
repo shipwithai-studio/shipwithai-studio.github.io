@@ -2,6 +2,14 @@
 # automatically (and drops the cover into assets/reels/<slug>.jpg). Leave a link empty if the
 # reel isn't on that platform. A blog post shows up on the reel's card when its front matter
 # has `reel_slug: <slug>`.
+- slug: papercut-zero-day
+  title: "PaperCut Zero-Day: What to Do Before the Fix"
+  date: 2026-12-25
+  blurb: "PaperCut runs printing at many schools and offices. On December 24 the company said attackers are targeting NG and MF print servers that can be…"
+  instagram: https://www.instagram.com/reel/DhYuZRchxm6/
+  youtube: https://youtube.com/shorts/DMfKcJC5juw
+  facebook: https://www.facebook.com/reel/1137413512450177/
+  x:
 - slug: nvidia-noca
   title: "Nvidia NOCA Explained: The AI Agent That Has to Prove It"
   date: 2026-12-25
