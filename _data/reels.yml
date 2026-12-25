@@ -2,6 +2,14 @@
 # automatically (and drops the cover into assets/reels/<slug>.jpg). Leave a link empty if the
 # reel isn't on that platform. A blog post shows up on the reel's card when its front matter
 # has `reel_slug: <slug>`.
+- slug: nvidia-noca
+  title: "Nvidia NOCA Explained: The AI Agent That Has to Prove It"
+  date: 2026-12-25
+  blurb: "NOCA stands for NVIDIA-Labs Open Computer Agent. It works a computer through apps, a browser and a terminal. Nvidia supplies the software around…"
+  instagram: https://www.instagram.com/reel/DhYWon1uhE7/
+  youtube: https://youtube.com/shorts/-32JB5PZMFc
+  facebook: https://www.facebook.com/reel/1212162045105145/
+  x:
 - slug: australia-offline
   title: "Why Australia Switched Off Government Websites for Christmas"
   date: 2026-12-24
