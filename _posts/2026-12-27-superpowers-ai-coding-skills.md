@@ -9,7 +9,7 @@ In December 2026, a developer gave the same small app to two AI coding agents. O
 
 So when is Superpowers worth it? This post covers what it does, the skills that matter, which projects it suits, and that test in detail.
 
-**Superpowers** is a free, open-source skills library for coding agents by Jesse Vincent and the team at Prime Radiant, with about 340,000 GitHub stars.[^repo][^stars] This is part 3 of our **AI skills** series. Part 1 covers Ponytail, part 2 covers Matt Pocock's skills, and part 4 covers AWS AI-DLC. Here we look at what Superpowers does, which projects it suits, the skills that matter most, and where it gets in the way.
+**Superpowers** is a free, open-source skills library for coding agents by Jesse Vincent and the team at Prime Radiant, with about 340,000 GitHub stars.[^repo][^stars] This is part 3 of our **AI skills** series. Part 1 covers Ponytail, part 2 covers Matt Pocock's skills, and [part 4 covers AWS AI-DLC](/blog/2026/12/aws-ai-dlc-explained/). Here we look at what Superpowers does, which projects it suits, the skills that matter most, and where it gets in the way.
 
 <div class="stills">
   <img src="/assets/blog/superpowers/hook.jpg" alt="Reel slide: Same app. Same score. 2.8x the cost. A plain agent and a caped agent, both scoring 32 out of 32." loading="lazy">
