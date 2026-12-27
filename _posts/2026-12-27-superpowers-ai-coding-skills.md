@@ -13,7 +13,7 @@ So when is Superpowers worth it? This post covers what it does, the skills that 
 
 <div class="stills">
   <img src="/assets/blog/superpowers/hook.jpg" alt="Reel slide: Same app. Same score. 2.8x the cost. A plain agent and a caped agent, both scoring 32 out of 32." loading="lazy">
-  <img src="/assets/blog/superpowers/workflow.jpg" alt="Reel slide: Plan before code. Ask, plan, sub-agent per task, review then finish." loading="lazy">
+  <img src="/assets/blog/superpowers/workflow.jpg" alt="Reel slide: How it works. Plan first. Build. Review." loading="lazy">
   <img src="/assets/blog/superpowers/fit.jpg" alt="Reel slide: Best fit. Just build for small, clear tasks; use it for fuzzy or big work." loading="lazy">
 </div>
 
