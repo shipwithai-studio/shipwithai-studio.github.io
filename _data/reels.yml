@@ -2,6 +2,14 @@
 # automatically (and drops the cover into assets/reels/<slug>.jpg). Leave a link empty if the
 # reel isn't on that platform. A blog post shows up on the reel's card when its front matter
 # has `reel_slug: <slug>`.
+- slug: ponytail
+  title: "Ponytail AI skill explained: stop your AI agent overbuilding"
+  date: 2027-01-02
+  blurb: "Ask an AI agent for a date picker and you get 335 lines. With the free Ponytail skill you get 10, because it reuses the app's own input and lets…"
+  instagram: https://www.instagram.com/reel/DhsrZNfqJtQ/
+  youtube: https://youtube.com/shorts/Ks2sdQfnpSg
+  facebook: https://www.facebook.com/reel/2984415278601833/
+  x:
 - slug: superpowers
   title: "Superpowers AI skills: same score, 2.8x the cost. When it's worth it"
   date: 2026-12-27
