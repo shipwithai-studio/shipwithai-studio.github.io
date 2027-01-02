@@ -5,14 +5,14 @@ description: "One developer logged 1,686 AI coding sessions and only two skills 
 tags: [AI coding, Claude Code, AI skills]
 reel_slug: ponytail
 ---
-In December 2026 a developer on DEV logged how they used AI coding skills across 1,686 sessions and five tools (Claude Code, Codex, Copilot CLI and two others). They had installed almost every popular `SKILL.md`. After 10.6 days only two public skills were still in daily use: Worktrunk and Ponytail.[^naresh]
+Ask an AI coding agent for a date picker. Without help, it installs a library or builds a whole calendar by hand: **335 lines**. A senior developer would reuse the input component the project already has, set it to `type="date"`, and let the browser bring the calendar: **10 lines**.[^readme]
 
-Here is what Ponytail does. You ask an AI coding agent for a date picker. It installs a library or builds a whole calendar by hand: **335 lines**. A senior developer would reuse the input component the project already has, set it to `type="date"`, and let the browser bring the calendar: **10 lines**.[^readme]
+That is Ponytail's own example. Does it hold up in real use? In December 2026 a developer on DEV logged how they used AI coding skills across 1,686 sessions and five tools (Claude Code, Codex, Copilot CLI and two others). They had installed almost every popular `SKILL.md`. After 10.6 days only two public skills were still in daily use: Worktrunk and Ponytail.[^naresh]
 
-That gap is the idea behind **Ponytail**, an open-source "lazy senior dev" skill for AI coding agents. It is the first part of our four-part series on AI skills. Parts 2 to 4 cover Matt Pocock's skills, Superpowers and AWS AI-DLC. This post is the long version of our reel, with the source behind every number.
+The 335-versus-10 gap is the idea behind **Ponytail**, an open-source "lazy senior dev" skill for AI coding agents. It is the first part of our four-part series on AI skills. Parts 2 to 4 cover Matt Pocock's skills, Superpowers and AWS AI-DLC. This post is the long version of our reel, with the source behind every number.
 
 <div class="stills">
-  <img src="/assets/blog/ponytail/hook.jpg" alt="Reel slide: 335 lines for a date picker. A senior writes 10. An eager AI agent next to a pile of code faces a calm senior dev with a ponytail." loading="lazy">
+  <img src="/assets/blog/ponytail/hook.jpg" alt="Reel slide: same date picker, 335 lines vs 10. An AI agent with a pile of code pages next to a calm senior dev with a ponytail holding a 10 lines card." loading="lazy">
   <img src="/assets/blog/ponytail/ladder.jpg" alt="Reel slide: the ladder. Do we need it at all, already in the repo, built into the platform, installed package, smallest code plus a test." loading="lazy">
   <img src="/assets/blog/ponytail/numbers.jpg" alt="Reel slide: does it work? 53% less code, 41% less time." loading="lazy">
 </div>
